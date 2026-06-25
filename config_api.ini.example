@@ -1,0 +1,6 @@
+[api]
+# Copia este fichero a `config_api.ini` y edita las credenciales reales.
+# `config_api.ini` está en .gitignore por defecto para evitar subir secretos.
+# Sustituye los valores por tus credenciales locales o usa variables de entorno.
+username = your_username_here
+password = your_password_here

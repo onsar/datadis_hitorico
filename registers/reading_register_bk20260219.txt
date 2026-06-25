@@ -1,0 +1,3 @@
+[{"ES0021000006763671LN": {"cif": "72815061M", "distributorCode": "8", "pointType": "5", "ultima": {"year": 2025, "month": 10, "day": 1}, "final": {"year": 2025, "month": 10, "day": 30}}}]
+
+

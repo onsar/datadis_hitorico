@@ -1,0 +1,31 @@
+# Ignorar archivos de configuración y credenciales locales
+*.ini
+
+# Ignorar resultados generados por la ejecución del código
+*.json
+
+# Ignorar artefactos de modelo serializados
+models.joblib
+
+# Ignorar archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Ignorar ficheros de logs
+logs/
+*.log
+
+# Ignorar ficheros locales que pueden contener credenciales o datos de usuario
+# archivos de configuración locales (config_api.ini ya cubierto por *.ini, pero lo listamos explícitamente)
+config_api.ini
+config_datadis.ini
+*.env
+
+# Registers: pueden contener keys y registros de lectura
+registers/temporal_key.txt
+registers/reading_register.txt
+
+# Respuestas y perfiles generados (pueden contener CUPS y datos de usuarios)
+responses/
+community_profiles/
+

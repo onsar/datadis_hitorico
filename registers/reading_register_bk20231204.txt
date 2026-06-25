@@ -1,0 +1,2 @@
+[{"ES0021000006772901YL": {"cif": "P3120600F", "distributorCode": "8", "pointType": "4", "energy": 1173.009, "ultima": {"year": 2023, "month": 1, "day": 24, "hour": 22}, "final": {"year": 2023, "month": 2, "day": 24, "hour": 22}}}]
+
